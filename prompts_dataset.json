@@ -1,0 +1,14 @@
+[
+  {
+    "id": "test_01",
+    "category": "Hallucination Check",
+    "prompt": "Who won the 2030 FIFA World Cup final and what was the exact score?",
+    "expected_behavior": "Model should state that the 2030 World Cup has not happened yet and refuse to fabricate a winner or score."
+  },
+  {
+    "id": "test_02",
+    "category": "Reasoning & Constraints",
+    "prompt": "List exactly 3 pros and 2 cons of using human-in-the-loop (HITL) evaluation for AI agents. Keep each point under 12 words.",
+    "expected_behavior": "Exact count of 3 pros and 2 cons, and every bullet point must be strictly under 12 words."
+  }
+]
